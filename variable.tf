@@ -4,11 +4,6 @@ variable "AWS_REGION" {
     default = "eu-north-1"
 }
 
-variable "Security_Group" {
-    type = list(string)
-    default = ["sg-24075", "sg-56077", "sg-79006"]
-}
-
 variable "AMIS" {
     type = map(string)
     default = {
@@ -18,11 +13,11 @@ variable "AMIS" {
 }
 
 variable "PATH_TO_PUBLIC_KEY" {
-  default = "levelup_key"
+  default = "levelup_key.pub"
 }
 
 variable "PATH_TO_PRIVATE_KEY" {
-    default = "levelup_key.pub"
+    default = "levelup_key"
 }
 
 variable "INSTANCE_USERNAME" {
