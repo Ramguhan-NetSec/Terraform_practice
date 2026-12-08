@@ -6,5 +6,4 @@ resource "aws_instance" "MyFirstInstance" {
     tags = {
         Name = "demoinstance-${count.index}"
     }
-}
 
